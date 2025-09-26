@@ -1,0 +1,117 @@
+/* Fondo general */
+body {
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  font-family: Verdana, sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  flex-direction: column; /* menú arriba y caja debajo */
+}
+
+/* Menú */
+.navbar {
+  background: #4CAF50;
+  padding: 10px;
+  width: 100%;
+  position: fixed; /* Menú fijo arriba */
+  top: 0;
+  left: 0;
+  z-index: 1000; /* para que quede sobre todo */
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li {
+  margin: 0 15px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+/* Contenedor principal */
+.container {
+  margin-top: 80px; /* separa el formulario del menú fijo */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/* Caja del formulario */
+.box {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  width: 320px;
+}
+
+h2 {
+  text-align: center;
+  color: #444;
+}
+
+/* Inputs */
+.input-group {
+  margin: 15px 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+  outline: none;
+}
+
+input:focus {
+  border-color: #74ebd5;
+  box-shadow: 0 0 6px rgba(116,235,213,0.6);
+}
+
+/* Botón */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #4CAF50;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+/* Resultado */
+#resultado {
+  margin-top: 20px;
+  padding: 15px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 10px;
+  display: none; /* oculto hasta calcular */
+  transition: all 0.5s ease;
+}
